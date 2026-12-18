@@ -104,29 +104,6 @@
   .card a.wa svg{width:17px;height:17px}
   .gal-note{text-align:center;color:#5d6a61;margin:30px auto 0;max-width:640px}
 
-  /* packages */
-  .pkgs{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;align-items:stretch}
-  @media(max-width:820px){.pkgs{grid-template-columns:1fr}}
-  .pkg{background:linear-gradient(165deg,var(--green2),var(--green) 55%,var(--green3));
-    border:1px solid rgba(201,162,75,.45);border-radius:22px;padding:30px 28px;display:flex;flex-direction:column;
-    box-shadow:0 18px 44px rgba(0,0,0,.35)}
-  .pkg .tag{align-self:flex-start;font-size:13.5px;font-weight:700;color:var(--green3);
-    background:linear-gradient(135deg,var(--gold2),var(--gold));border-radius:999px;padding:4px 14px}
-  .pkg h3{font-size:27px;margin:14px 0 2px}
-  .pkg .price{font-family:'Amiri',serif;font-size:34px;color:var(--gold2);line-height:1.3}
-  .pkg .price small{font-size:16px;color:var(--muted);font-family:'Tajawal',sans-serif}
-  .pkg ul{list-style:none;margin:18px 0 24px;padding:18px 0 0;border-top:1px dashed rgba(201,162,75,.4);
-    display:grid;grid-template-columns:1fr 1fr;gap:9px 18px}
-  @media(max-width:480px){.pkg ul{grid-template-columns:1fr}}
-  .pkg li{position:relative;padding-inline-start:24px;color:#ece2c9;font-size:15.5px}
-  .pkg li::before{content:"";position:absolute;inset-inline-start:2px;top:9px;width:9px;height:9px;
-    transform:rotate(45deg);background:var(--gold);border-radius:2px}
-  .pkg .btn{margin-top:auto;justify-content:center}
-  .custom{margin-top:22px;border:1.5px dashed rgba(201,162,75,.6);border-radius:22px;padding:30px 28px;
-    display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:18px;background:rgba(201,162,75,.05)}
-  .custom h3{font-size:25px;color:var(--gold2)}
-  .custom p{margin:6px 0 0;color:#ddd2b8;max-width:620px}
-
   /* steps */
   .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;counter-reset:step}
   @media(max-width:900px){.steps{grid-template-columns:repeat(2,1fr)}}
@@ -194,7 +171,6 @@ input,select,textarea{font-size:max(16px,1rem)}
     </a>
     <nav aria-label="أقسام الصفحة">
       <a href="#designs">تصاميم الكوشات</a>
-      <a href="#packages">البكجات</a>
       <a href="#steps">خطوات الحجز</a>
       <a href="#booking">احجز مناسبتك</a>
     </nav>
@@ -244,7 +220,7 @@ input,select,textarea{font-size:max(16px,1rem)}
         <div class="why">
           <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round"><path d="M4 20V9l8-5 8 5v11M9 20v-6h6v6"/></svg></div>
           <h3>كل أنواع المواقع</h3>
-          <p>قاعات، مخيمات، استراحات وشاليهات، وحفلات منزلية — كل موقع له تصميمه وبكجه المناسب.</p>
+          <p>قاعات، مخيمات، استراحات وشاليهات، وحفلات منزلية — كل موقع له تصميمه المناسب.</p>
         </div>
         <div class="why">
           <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M19.1 4.9 17 7M7 17l-2.1 2.1"/></svg></div>
@@ -285,26 +261,6 @@ input,select,textarea{font-size:max(16px,1rem)}
     </div>
   </section>
 
-  <!-- packages -->
-  <section id="packages">
-    <div class="wrap">
-      <div class="sec-head">
-        <h2>بكجات الحفلات</h2>
-        <div class="rule"></div>
-        <p>بكجات جاهزة بأسعار واضحة ومحتويات محددة. اختر البكج المناسب لعدد ضيوفك واحجز عبر واتساب.</p>
-      </div>
-      <div class="pkgs" id="pkgGrid"></div>
-      <div class="custom">
-        <div>
-          <h3>قاعات · استراحات وشاليهات · حفلات منزلية</h3>
-          <p>بكجات القاعات والاستراحات والحفلات المنزلية تُجهَّز حسب الطلب: عدد الضيوف، مساحة الموقع،
-             والتصميم اللي تختاره. أرسل لنا تفاصيل مناسبتك ونجهّز لك العرض المناسب.</p>
-        </div>
-        <a class="btn" data-wa="السلام عليكم، أبغى عرض سعر لبكج حسب الطلب (قاعة / استراحة / حفلة منزلية) عند فولكروم ايفنت." target="_blank" rel="noopener">اطلب عرضك عبر واتساب</a>
-      </div>
-    </div>
-  </section>
-
   <!-- steps -->
   <section id="steps" class="light">
     <div class="wrap">
@@ -315,7 +271,7 @@ input,select,textarea{font-size:max(16px,1rem)}
       </div>
       <div class="steps">
         <div class="step"><h3>تواصل معنا</h3><p>أرسل رسالة واتساب بتاريخ المناسبة ونوع الموقع وعدد الضيوف التقريبي.</p></div>
-        <div class="step"><h3>اختر التصميم والبكج</h3><p>اختر كوشتك من تصاميم 2027 أو بكجًا جاهزًا، ونضبط الألوان والتفاصيل معك.</p></div>
+        <div class="step"><h3>اختر التصميم</h3><p>اختر كوشتك من تصاميم 2027، ونضبط الألوان والتفاصيل معك.</p></div>
         <div class="step"><h3>ثبّت الحجز</h3><p>نؤكد التاريخ والتفاصيل النهائية، ويُثبَّت حجزك رسميًا عند المؤسسة.</p></div>
         <div class="step"><h3>يوم المناسبة</h3><p>نركّب ونجهّز كل شيء قبل وصول الضيوف، وانت استمتع بليلة تليق فيك.</p></div>
       </div>
@@ -355,7 +311,7 @@ input,select,textarea{font-size:max(16px,1rem)}
               <option>حفلة منزلية</option><option>أوت دور (خارجي)</option>
             </select></div>
           <div><label for="fGuests">عدد الضيوف التقريبي</label><input id="fGuests" type="number" min="1" inputmode="numeric" placeholder="مثال: 100"></div>
-          <div class="full"><label for="fPick">التصميم أو البكج المطلوب</label><select id="fPick"></select></div>
+          <div class="full"><label for="fPick">التصميم المطلوب</label><select id="fPick"></select></div>
           <div class="full"><label for="fNotes">ملاحظات إضافية</label><textarea id="fNotes" placeholder="أي تفاصيل تهمك: الألوان، المدينة، وقت الحفل..."></textarea></div>
         </div>
         <button class="btn" type="submit">
@@ -410,30 +366,10 @@ document.getElementById("gallery").innerHTML = designs.map(function(d){
     + '<a class="wa" target="_blank" rel="noopener" href="' + waLink(msg) + '">' + waIcon + 'احجز هذا التصميم</a></div></article>';
 }).join("");
 
-var packages = [
-  {tag:"عقد قران · 30 فرد", name:"بكج عقد قران — مخيم صغير", price:"3,500",
-   items:["كوشه","طاولة حلا","طاولة عطور","8 طاولات خدمة مع التزيين","بارتيشن","مرايا بالأسماء","علاق العبايات"]},
-  {tag:"أوت دور · 50 فرد", name:"بكج أوت دور", price:"9,500",
-   items:["الكوشه والاستيج","الممر","الثريات علي الممر","عقد الانوار الكهرباء 100 متر","6 طاولات طعام مع الورد والكراسي","ستائر خلف الكوشه بطول الجدار","مرايا + نيش رفوف جنبها","استقبال خارجي بالأسماء","8 كنبات مع الطاولات المضيئة","استقبال الحلا جنب الكوشه كبير"]},
-  {tag:"مخيم · 70 شخص", name:"بكج مخيم 70 شخص", price:"9,800",
-   items:["كوشه بسيطه","كنب vp 8","14 كنبه أمريكي بالخلف","ممر مع استيج","ستائر","فرش موكيت","استقبال اسماء مرايا","استقبال الحلا"]},
-  {tag:"مخيمات · 100 فرد", name:"بكج كامل في المخيمات — 100 فرد", price:"9,500", note:"بدون الموكيت",
-   items:["كوشه بسيطه","كنب vp 8","18 كنبه أمريكي بالخلف","ممر مع استيج","ستائر","استقبال اسماء مرايا","استقبال الحلا"]}
-];
-
-document.getElementById("pkgGrid").innerHTML = packages.map(function(p){
-  var msg = "السلام عليكم، أبغى أحجز «" + p.name + "» (" + p.tag + ") بسعر " + p.price + " ريال عند فولكروم ايفنت. ممكن تأكيد التوفر والتفاصيل؟";
-  return '<article class="pkg"><span class="tag">' + p.tag + '</span><h3>' + p.name + '</h3>'
-    + '<div class="price">' + p.price + ' <small>ريال</small>' + (p.note ? ' <small style="color:var(--gold2);font-weight:700">· ' + p.note + '</small>' : '') + '</div><ul>'
-    + p.items.map(function(i){ return "<li>" + i + "</li>"; }).join("")
-    + '</ul><a class="btn" target="_blank" rel="noopener" href="' + waLink(msg) + '">' + waIcon + 'احجز هذا البكج</a></article>';
-}).join("");
-
 var pick = document.getElementById("fPick");
 var opts = ["لسا ما قررت — أبغى اقتراحكم"]
   .concat(designs.map(function(d){ return "كوشة " + d[0] + " (" + d[1] + ")"; }))
-  .concat(packages.map(function(p){ return p.name + " — " + p.price + " ريال"; }))
-  .concat(["بكج حسب الطلب (قاعة / استراحة / منزلية)"]);
+  .concat(["تصميم حسب الطلب (قاعة / استراحة / منزلية)"]);
 pick.innerHTML = opts.map(function(o){ return "<option>" + o + "</option>"; }).join("");
 
 document.getElementById("bookForm").addEventListener("submit", function(e){
@@ -444,7 +380,7 @@ document.getElementById("bookForm").addEventListener("submit", function(e){
   if (v("fDate"))   lines.push("تاريخ المناسبة: " + v("fDate"));
   lines.push("نوع الموقع: " + v("fVenue"));
   if (v("fGuests")) lines.push("عدد الضيوف التقريبي: " + v("fGuests"));
-  lines.push("التصميم / البكج: " + v("fPick"));
+  lines.push("التصميم: " + v("fPick"));
   if (v("fNotes"))  lines.push("ملاحظات: " + v("fNotes"));
   window.open(waLink(lines.join("\n")), "_blank");
 });
