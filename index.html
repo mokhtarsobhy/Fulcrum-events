@@ -6,7 +6,7 @@
 <meta name="color-scheme" content="dark" />
 <link rel="icon" href="data:," />
 <title>فولكروم ايفنت — للحفلات والمناسبات وتنسيق الزهور</title>
-<meta name="description" content="مؤسسة فولكروم ايفنت للحفلات والمناسبات وتنسيق الزهور — الجبيل. من الفكرة إلى التنفيذ.. نهتم بكل التفاصيل." />
+<meta name="description" content="مؤسسة فولكروم ايفنت للحفلات والمناسبات وتنسيق الزهور والهدايا — الجبيل. من الفكرة إلى التنفيذ.. نهتم بكل التفاصيل." />
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Tajawal:wght@300;400;500;700;800&display=swap" rel="stylesheet">
@@ -41,7 +41,7 @@
   .light .sec-head p{color:#5d6a61}
 
   /* top bar */
-  .topbar{position:sticky;top:0;z-index:40;background:rgba(7,31,23,.92);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);
+  .topbar{position:sticky;top:0;z-index:40;background:rgba(7,31,23,.92);backdrop-filter:blur(10px);
     border-bottom:1px solid rgba(201,162,75,.35)}
   .topbar .wrap{display:flex;align-items:center;justify-content:space-between;gap:14px;padding-top:10px;padding-bottom:10px}
   .brand{display:flex;align-items:center;gap:12px;text-decoration:none}
@@ -104,6 +104,34 @@
   .card a.wa svg{width:17px;height:17px}
   .gal-note{text-align:center;color:#5d6a61;margin:30px auto 0;max-width:640px}
 
+  /* departments */
+  .depts{display:grid;gap:26px}
+  .dept{background:#fffdf7;border:1px solid #e2d5b8;border-top:3px solid var(--gold);border-radius:22px;
+    padding:34px 32px;box-shadow:0 14px 36px rgba(12,43,33,.10)}
+  .dept-head{display:flex;flex-wrap:wrap;align-items:center;gap:18px;margin-bottom:8px}
+  .dept .num{font-family:'Amiri',serif;font-size:44px;line-height:1;color:var(--gold);direction:ltr}
+  .dept .ic{width:58px;height:58px;flex:none;border-radius:50%;display:grid;place-items:center;
+    background:radial-gradient(circle at 35% 30%,var(--green2),var(--green3));border:1.5px solid var(--gold)}
+  .dept .ic svg{width:28px;height:28px;stroke:var(--gold2)}
+  .dept-head h3{font-size:clamp(26px,4vw,34px);color:var(--green)}
+  .dept-head .tagline{color:#5d6a61;font-size:16px;margin-top:2px}
+  .dept-head .btn{margin-inline-start:auto}
+  .dept-items{list-style:none;margin:18px 0 0;padding:20px 0 0;border-top:1px dashed #d8c69a;
+    display:grid;grid-template-columns:repeat(2,1fr);gap:6px 34px}
+  @media(max-width:720px){.dept-items{grid-template-columns:1fr}.dept{padding:28px 22px}
+    .dept-head .btn{margin-inline-start:0;width:100%;justify-content:center}}
+  .dept-items li{display:flex;align-items:center;gap:14px;padding:11px 0;border-bottom:1px solid #f0e6cd}
+  .dept-items li:last-child{border-bottom:none}
+  .dept-items b{color:var(--green);font-size:17px;display:block;line-height:1.45}
+  .dept-items p{margin:2px 0 0;color:#5d6a61;font-size:14.5px;line-height:1.65}
+  .dept-items a.ask{flex:none;margin-inline-start:auto;display:inline-flex;align-items:center;gap:6px;min-height:44px;
+    padding:8px 15px;border-radius:999px;border:1px solid var(--gold);color:var(--green);background:rgba(201,162,75,.10);
+    text-decoration:none;font-weight:700;font-size:13.5px;white-space:nowrap}
+  .dept-items a.ask:hover{background:var(--green);color:var(--gold2)}
+  .dept-items a.ask svg{width:15px;height:15px}
+  .dept-note{text-align:center;color:#5d6a61;margin:28px auto 0;max-width:680px}
+  .steps-sec{background:var(--ivory2)}
+
   /* steps */
   .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;counter-reset:step}
   @media(max-width:900px){.steps{grid-template-columns:repeat(2,1fr)}}
@@ -151,15 +179,6 @@
   .float-wa svg{width:30px;height:30px;fill:#fff}
   @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 </style>
-
-<style id="ios-safari-fixes">
-/* iOS Safari: notch/home-indicator safe areas + comfortable touch targets */
-.topbar{padding-top:env(safe-area-inset-top,0px)}
-.wa-float,.float-wa{margin-inline-start:env(safe-area-inset-left,0px);margin-inline-end:env(safe-area-inset-right,0px)}
-.lightbox{padding-top:calc(22px + env(safe-area-inset-top,0px));padding-bottom:calc(22px + env(safe-area-inset-bottom,0px));padding-left:calc(22px + env(safe-area-inset-left,0px));padding-right:calc(22px + env(safe-area-inset-right,0px))}
-.btn-small,.top-cta{min-height:44px}
-input,select,textarea{font-size:max(16px,1rem)}
-</style>
 </head>
 <body>
 
@@ -170,6 +189,7 @@ input,select,textarea{font-size:max(16px,1rem)}
       <span><b>فولكروم ايفنت</b><span>للحفلات والمناسبات وتنسيق الزهور</span></span>
     </a>
     <nav aria-label="أقسام الصفحة">
+      <a href="#departments">أقسامنا الثلاثة</a>
       <a href="#designs">تصاميم الكوشات</a>
       <a href="#steps">خطوات الحجز</a>
       <a href="#booking">احجز مناسبتك</a>
@@ -187,19 +207,87 @@ input,select,textarea{font-size:max(16px,1rem)}
       <div class="kicker">مؤسسة فولكروم ايفنت — الجبيل</div>
       <h1>حفلتك تستاهل <span class="gold">مشهدًا يليق بها</span></h1>
       <div class="slogan">من الفكرة إلى التنفيذ.. نهتم بكل التفاصيل</div>
-      <p class="lead">تصميم وتنفيذ الحفلات والمناسبات وتنسيق الزهور: كوشات فاخرة، ممرات واسعة،
-        وجلسات متناظرة بإضاءة تبيّن كل تفصيلة — في القاعات والمخيمات والاستراحات والمنازل.</p>
+      <p class="lead">ثلاثة أقسام تحت سقف واحد: <b>الحفلات</b> بكوشات فاخرة وممرات واسعة وجلسات متناظرة،
+        و<b>تنسيق الورود</b> الطبيعية لكل مناسبة، و<b>الهدايا</b> المنسقة بالورد جاهزة للإهداء.</p>
       <div class="hero-cta">
         <a class="btn" data-wa="السلام عليكم، أبغى أحجز مناسبة عند فولكروم ايفنت. ممكن التفاصيل؟" target="_blank" rel="noopener">
           <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2Zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2Z"/></svg>
           احجز عبر واتساب</a>
-        <a class="btn ghost" href="#designs">شاهد تصاميم الكوشات</a>
+        <a class="btn ghost" href="#departments">تعرّف على أقسامنا الثلاثة</a>
       </div>
       <div class="hero-facts">
         <span><b>الموقع:</b> شارع الرياض، جبيل البلد</span>
         <span><b>الدوام:</b> السبت–الخميس 4م–11م · الجمعة 4م–10م</span>
         <span><b>للحجز والاستفسار:</b> <span dir="ltr">0539908416</span></span>
       </div>
+    </div>
+  </section>
+
+  <!-- departments -->
+  <section id="departments" class="light">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>أقسامنا الثلاثة</h2>
+        <div class="rule"></div>
+        <p>حفلات، وتنسيق ورود، وهدايا — منظومة واحدة: عميلة الحفلة تكملها بالورد والهدايا،
+           وعميلة الهدية ترجع تحجز مناسبتها عندنا.</p>
+      </div>
+      <div class="depts">
+
+        <article class="dept">
+          <div class="dept-head">
+            <span class="num" aria-hidden="true">01</span>
+            <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round"><path d="M5 21V11a7 7 0 0 1 14 0v10M3 21h18M12 4v2M8.5 21v-6a3.5 3.5 0 0 1 7 0v6"/></svg></span>
+            <div><h3>قسم الحفلات</h3><div class="tagline">تصميم وتنفيذ كامل لمناسبتك، من الفكرة إلى التنفيذ</div></div>
+            <a class="btn" data-wa="السلام عليكم، أبغى أستفسر عن قسم الحفلات عند فولكروم ايفنت (كوشة واستقبال / عقد قران / تخرج / مواليد). ممكن التفاصيل؟" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2Zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2Z"/></svg>احجز حفلتك عبر واتساب</a>
+          </div>
+          <ul class="dept-items">
+          <li><div><b>كوشة واستقبال</b><p>تنسيق كوشة واستقبال كامل في القاعة أو الاستراحة أو الشاليه أو البيت أو المخيم، حسب المكان وعدد الضيوف.</p></div><a class="ask" data-wa="السلام عليكم، أبغى أستفسر عن «كوشة واستقبال» من قسم الحفلات عند فولكروم ايفنت." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2Zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2Z"/></svg>استفسر</a></li>
+          <li><div><b>عقد قران</b><p>تنسيق عقد قران أنيق يليق بليلة العمر، كوشة واستقبال وضيافة بتنسيق متكامل.</p></div><a class="ask" data-wa="السلام عليكم، أبغى أستفسر عن «عقد قران» من قسم الحفلات عند فولكروم ايفنت." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2Zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2Z"/></svg>استفسر</a></li>
+          <li><div><b>حفلة تخرج</b><p>تنسيق تخرج بخلفية وطاولة حلا وتفاصيل على ذوق الخريجة.</p></div><a class="ask" data-wa="السلام عليكم، أبغى أستفسر عن «حفلة تخرج» من قسم الحفلات عند فولكروم ايفنت." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2Zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2Z"/></svg>استفسر</a></li>
+          <li><div><b>مواليد واستقبال مولود</b><p>تنسيق استقبال مولود ناعم بالورد والتفاصيل، في البيت أو القاعة.</p></div><a class="ask" data-wa="السلام عليكم، أبغى أستفسر عن «مواليد واستقبال مولود» من قسم الحفلات عند فولكروم ايفنت." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2Zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2Z"/></svg>استفسر</a></li>
+          <li><div><b>طاولات ضيافة ومداخل</b><p>تنسيق طاولة ضيافة ومدخل مناسبة بالورد والإضاءة يكمل شكل الحفلة.</p></div><a class="ask" data-wa="السلام عليكم، أبغى أستفسر عن «طاولات ضيافة ومداخل» من قسم الحفلات عند فولكروم ايفنت." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2Zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2Z"/></svg>استفسر</a></li>
+          </ul>
+        </article>
+
+        <article class="dept">
+          <div class="dept-head">
+            <span class="num" aria-hidden="true">02</span>
+            <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round"><circle cx="12" cy="9" r="3"/><path d="M12 6c-1.8-2.6.4-4.5 0-4.5S10.2 3.4 12 6ZM9.4 7.2C6.4 6 5 8.4 5.2 8.6c.2.2 2.8.4 4.2-1.4ZM14.6 7.2c3-1.2 4.4 1.2 4.2 1.4-.2.2-2.8.4-4.2-1.4ZM12 12v9M12 16c-2.4 0-4-1.4-4.4-3.4C9.6 12.4 11.4 13.6 12 16ZM12 18c2.4 0 4-1.4 4.4-3.4C14.4 14.4 12.6 15.6 12 18Z"/></svg></span>
+            <div><h3>قسم تنسيق الورود</h3><div class="tagline">ورد طبيعي منسق على ذوقك، للإهداء اليومي ولأكبر المناسبات</div></div>
+            <a class="btn" data-wa="السلام عليكم، أبغى أستفسر عن قسم تنسيق الورود عند فولكروم ايفنت (باقات / فازة / باقة عروسة). ممكن التفاصيل؟" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2Zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2Z"/></svg>اطلب وردك عبر واتساب</a>
+          </div>
+          <ul class="dept-items">
+          <li><div><b>باقة ورد صغيرة</b><p>باقة ورد طبيعي منسقة على ذوقك، مناسبة للإهداء اليومي.</p></div><a class="ask" data-wa="السلام عليكم، أبغى أستفسر عن «باقة ورد صغيرة» من قسم تنسيق الورود عند فولكروم ايفنت." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2Zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2Z"/></svg>استفسر</a></li>
+          <li><div><b>باقة ورد وسط</b><p>باقة ورد طبيعي بحجم متوسط وألوان من اختيارك.</p></div><a class="ask" data-wa="السلام عليكم، أبغى أستفسر عن «باقة ورد وسط» من قسم تنسيق الورود عند فولكروم ايفنت." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2Zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2Z"/></svg>استفسر</a></li>
+          <li><div><b>باقة ورد كبيرة</b><p>باقة فاخرة بحجم كبير للمناسبات الخاصة.</p></div><a class="ask" data-wa="السلام عليكم، أبغى أستفسر عن «باقة ورد كبيرة» من قسم تنسيق الورود عند فولكروم ايفنت." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2Zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2Z"/></svg>استفسر</a></li>
+          <li><div><b>فازة ورد هدية</b><p>فازة ورد طبيعي منسقة جاهزة للإهداء مع كارت.</p></div><a class="ask" data-wa="السلام عليكم، أبغى أستفسر عن «فازة ورد هدية» من قسم تنسيق الورود عند فولكروم ايفنت." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2Zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2Z"/></svg>استفسر</a></li>
+          <li><div><b>باقة عروسة</b><p>باقة عروسة ورد طبيعي متناسقة مع فستانك وكوشتك.</p></div><a class="ask" data-wa="السلام عليكم، أبغى أستفسر عن «باقة عروسة» من قسم تنسيق الورود عند فولكروم ايفنت." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2Zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2Z"/></svg>استفسر</a></li>
+          <li><div><b>تنسيق ورد طاولة ومدخل</b><p>تنسيق ورد لطاولات الضيافة ومداخل المناسبات.</p></div><a class="ask" data-wa="السلام عليكم، أبغى أستفسر عن «تنسيق ورد طاولة ومدخل» من قسم تنسيق الورود عند فولكروم ايفنت." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2Zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2Z"/></svg>استفسر</a></li>
+          <li><div><b>ورد فعاليات وشركات</b><p>تنسيقات ورد للفعاليات والمكاتب والشركات، طلبات دورية ومناسبات.</p></div><a class="ask" data-wa="السلام عليكم، أبغى أستفسر عن «ورد فعاليات وشركات» من قسم تنسيق الورود عند فولكروم ايفنت." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2Zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2Z"/></svg>استفسر</a></li>
+          </ul>
+        </article>
+
+        <article class="dept">
+          <div class="dept-head">
+            <span class="num" aria-hidden="true">03</span>
+            <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round"><path d="M4 11h16v9H4zM3 7h18v4H3zM12 7v13M12 7c-3.5 0-4.5-1.6-4-3 .4-1.2 2.2-1.4 3.2.2L12 7l.8-2.8c1-1.6 2.8-1.4 3.2-.2.5 1.4-.5 3-4 3Z"/></svg></span>
+            <div><h3>قسم الهدايا</h3><div class="tagline">بوكسات منسقة بالورد وتغليف فاخر، جاهزة للإهداء</div></div>
+            <a class="btn" data-wa="السلام عليكم، أبغى أستفسر عن قسم الهدايا عند فولكروم ايفنت (بوكس هدية / هدية مولود / تخرج / عروسة / شركات). ممكن التفاصيل؟" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2Zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2Z"/></svg>اطلب هديتك عبر واتساب</a>
+          </div>
+          <ul class="dept-items">
+          <li><div><b>بوكس هدية بالورد</b><p>بوكس هدية منسق بالورد الطبيعي مع كارت إهداء، جاهز للتسليم.</p></div><a class="ask" data-wa="السلام عليكم، أبغى أستفسر عن «بوكس هدية بالورد» من قسم الهدايا عند فولكروم ايفنت." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2Zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2Z"/></svg>استفسر</a></li>
+          <li><div><b>هدية مولود</b><p>بوكس هدية مولود منسق بالورد والتفاصيل الناعمة.</p></div><a class="ask" data-wa="السلام عليكم، أبغى أستفسر عن «هدية مولود» من قسم الهدايا عند فولكروم ايفنت." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2Zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2Z"/></svg>استفسر</a></li>
+          <li><div><b>هدية تخرج</b><p>بوكس هدية تخرج يليق بالإنجاز، بالورد وكارت تهنئة.</p></div><a class="ask" data-wa="السلام عليكم، أبغى أستفسر عن «هدية تخرج» من قسم الهدايا عند فولكروم ايفنت." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2Zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2Z"/></svg>استفسر</a></li>
+          <li><div><b>هدية عروسة</b><p>بوكس هدية عروسة فاخر بالورد والتغليف الأنيق.</p></div><a class="ask" data-wa="السلام عليكم، أبغى أستفسر عن «هدية عروسة» من قسم الهدايا عند فولكروم ايفنت." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2Zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2Z"/></svg>استفسر</a></li>
+          <li><div><b>هدايا شركات</b><p>هدايا شركات منسقة بالجملة للمناسبات والموظفين والعملاء.</p></div><a class="ask" data-wa="السلام عليكم، أبغى أستفسر عن «هدايا شركات» من قسم الهدايا عند فولكروم ايفنت." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2Zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2Z"/></svg>استفسر</a></li>
+          <li><div><b>تغليف هدية</b><p>تغليف فاخر لهديتك مع ورد وكارت، ونجهزها جاهزة للإهداء.</p></div><a class="ask" data-wa="السلام عليكم، أبغى أستفسر عن «تغليف هدية» من قسم الهدايا عند فولكروم ايفنت." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2Zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2Z"/></svg>استفسر</a></li>
+          </ul>
+        </article>
+
+      </div>
+      <p class="dept-note">للحجز والاستفسار عن أي قسم: واتساب المؤسسة <b dir="ltr">0539908416</b> —
+        شارع الرياض، جبيل البلد · السبت–الخميس 4م–11م، الجمعة 4م–10م.</p>
     </div>
   </section>
 
@@ -220,7 +308,7 @@ input,select,textarea{font-size:max(16px,1rem)}
         <div class="why">
           <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round"><path d="M4 20V9l8-5 8 5v11M9 20v-6h6v6"/></svg></div>
           <h3>كل أنواع المواقع</h3>
-          <p>قاعات، مخيمات، استراحات وشاليهات، وحفلات منزلية — كل موقع له تصميمه المناسب.</p>
+          <p>قاعات، مخيمات، استراحات وشاليهات، وحفلات منزلية — كل موقع له تصميمه المناسب، وورد وهدايا لكل يوم.</p>
         </div>
         <div class="why">
           <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M19.1 4.9 17 7M7 17l-2.1 2.1"/></svg></div>
@@ -262,7 +350,7 @@ input,select,textarea{font-size:max(16px,1rem)}
   </section>
 
   <!-- steps -->
-  <section id="steps" class="light">
+  <section id="steps" class="light steps-sec">
     <div class="wrap">
       <div class="sec-head">
         <h2>خطوات الحجز</h2>
@@ -271,7 +359,7 @@ input,select,textarea{font-size:max(16px,1rem)}
       </div>
       <div class="steps">
         <div class="step"><h3>تواصل معنا</h3><p>أرسل رسالة واتساب بتاريخ المناسبة ونوع الموقع وعدد الضيوف التقريبي.</p></div>
-        <div class="step"><h3>اختر التصميم</h3><p>اختر كوشتك من تصاميم 2027، ونضبط الألوان والتفاصيل معك.</p></div>
+        <div class="step"><h3>اختر القسم والتصميم</h3><p>اختر قسمك وتصميمك — كوشة من تصاميم 2027، أو ورد، أو هدية — ونضبط الألوان والتفاصيل معك.</p></div>
         <div class="step"><h3>ثبّت الحجز</h3><p>نؤكد التاريخ والتفاصيل النهائية، ويُثبَّت حجزك رسميًا عند المؤسسة.</p></div>
         <div class="step"><h3>يوم المناسبة</h3><p>نركّب ونجهّز كل شيء قبل وصول الضيوف، وانت استمتع بليلة تليق فيك.</p></div>
       </div>
@@ -284,7 +372,7 @@ input,select,textarea{font-size:max(16px,1rem)}
       <div class="book-info">
         <h2>احجز مناسبتك <span class="gold">اليوم</span></h2>
         <div class="rule" style="margin-inline:0"></div>
-        <p>عبّئ النموذج وسيُجهَّز لك رسالة واتساب كاملة بتفاصيل مناسبتك،
+        <p>عبّئ النموذج وسيُجهَّز لك رسالة واتساب كاملة بتفاصيل طلبك — حفلة أو ورد أو هدية —
            أو تواصل معنا مباشرة في أوقات الدوام.</p>
         <div class="info-line">
           <svg viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round"><path d="M12 21s-7-5.5-7-11a7 7 0 0 1 14 0c0 5.5-7 11-7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg>
@@ -301,18 +389,17 @@ input,select,textarea{font-size:max(16px,1rem)}
       </div>
 
       <form id="bookForm">
-        <h3>طلب حجز عبر واتساب</h3>
+        <h3>طلبك عبر واتساب</h3>
         <div class="fgrid">
           <div><label for="fName">الاسم</label><input id="fName" type="text" placeholder="اسمك الكريم" autocomplete="name"></div>
-          <div><label for="fDate">تاريخ المناسبة</label><input id="fDate" type="date"></div>
-          <div><label for="fVenue">نوع الموقع</label>
-            <select id="fVenue">
-              <option>قاعة</option><option>مخيم</option><option>استراحة / شاليه</option>
-              <option>حفلة منزلية</option><option>أوت دور (خارجي)</option>
+          <div><label for="fDate">تاريخ المناسبة / الطلب</label><input id="fDate" type="date"></div>
+          <div><label for="fDept">القسم المطلوب</label>
+            <select id="fDept">
+              <option>قسم الحفلات</option><option>قسم تنسيق الورود</option><option>قسم الهدايا</option>
             </select></div>
-          <div><label for="fGuests">عدد الضيوف التقريبي</label><input id="fGuests" type="number" min="1" inputmode="numeric" placeholder="مثال: 100"></div>
-          <div class="full"><label for="fPick">التصميم المطلوب</label><select id="fPick"></select></div>
-          <div class="full"><label for="fNotes">ملاحظات إضافية</label><textarea id="fNotes" placeholder="أي تفاصيل تهمك: الألوان، المدينة، وقت الحفل..."></textarea></div>
+          <div><label for="fGuests">عدد الضيوف / الكمية</label><input id="fGuests" type="number" min="1" inputmode="numeric" placeholder="مثال: 100"></div>
+          <div class="full"><label for="fPick">الخدمة أو التصميم المطلوب</label><select id="fPick"></select></div>
+          <div class="full"><label for="fNotes">ملاحظات إضافية</label><textarea id="fNotes" placeholder="أي تفاصيل تهمك: نوع الموقع، الألوان، المدينة، وقت المناسبة..."></textarea></div>
         </div>
         <button class="btn" type="submit">
           <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2Zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2Z"/></svg>
@@ -366,21 +453,32 @@ document.getElementById("gallery").innerHTML = designs.map(function(d){
     + '<a class="wa" target="_blank" rel="noopener" href="' + waLink(msg) + '">' + waIcon + 'احجز هذا التصميم</a></div></article>';
 }).join("");
 
+var deptItems = [
+  ["قسم الحفلات", ["كوشة واستقبال","عقد قران","حفلة تخرج","مواليد واستقبال مولود","طاولات ضيافة ومداخل"]],
+  ["قسم تنسيق الورود", ["باقة ورد صغيرة","باقة ورد وسط","باقة ورد كبيرة","فازة ورد هدية","باقة عروسة","تنسيق ورد طاولة ومدخل","ورد فعاليات وشركات"]],
+  ["قسم الهدايا", ["بوكس هدية بالورد","هدية مولود","هدية تخرج","هدية عروسة","هدايا شركات","تغليف هدية"]]
+];
+
 var pick = document.getElementById("fPick");
-var opts = ["لسا ما قررت — أبغى اقتراحكم"]
-  .concat(designs.map(function(d){ return "كوشة " + d[0] + " (" + d[1] + ")"; }))
-  .concat(["تصميم حسب الطلب (قاعة / استراحة / منزلية)"]);
-pick.innerHTML = opts.map(function(o){ return "<option>" + o + "</option>"; }).join("");
+pick.innerHTML = "<option>لسا ما قررت — أبغى اقتراحكم</option>"
+  + deptItems.map(function(g){
+      return '<optgroup label="' + g[0] + '">'
+        + g[1].map(function(o){ return "<option>" + g[0] + ": " + o + "</option>"; }).join("")
+        + "</optgroup>";
+    }).join("")
+  + '<optgroup label="تصاميم الكوشات 2027">'
+  + designs.map(function(d){ return "<option>كوشة " + d[0] + " (" + d[1] + ")</option>"; }).join("")
+  + "</optgroup>";
 
 document.getElementById("bookForm").addEventListener("submit", function(e){
   e.preventDefault();
   var v = function(id){ return document.getElementById(id).value.trim(); };
-  var lines = ["السلام عليكم، أبغى أحجز مناسبة عند فولكروم ايفنت."];
+  var lines = ["السلام عليكم، أبغى أطلب من فولكروم ايفنت."];
   if (v("fName"))   lines.push("الاسم: " + v("fName"));
-  if (v("fDate"))   lines.push("تاريخ المناسبة: " + v("fDate"));
-  lines.push("نوع الموقع: " + v("fVenue"));
-  if (v("fGuests")) lines.push("عدد الضيوف التقريبي: " + v("fGuests"));
-  lines.push("التصميم: " + v("fPick"));
+  if (v("fDate"))   lines.push("تاريخ المناسبة / الطلب: " + v("fDate"));
+  lines.push("القسم: " + v("fDept"));
+  if (v("fGuests")) lines.push("عدد الضيوف / الكمية: " + v("fGuests"));
+  lines.push("الخدمة / التصميم: " + v("fPick"));
   if (v("fNotes"))  lines.push("ملاحظات: " + v("fNotes"));
   window.open(waLink(lines.join("\n")), "_blank");
 });
